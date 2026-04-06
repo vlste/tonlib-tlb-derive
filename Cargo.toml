@@ -1,0 +1,24 @@
+[package]
+name = "tonlib-tlb-derive"
+version = "0.1.0"
+edition = "2021"
+description = "Derive macro for tonlib-core TLB types"
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/vlste/tonlib-tlb-derive"
+documentation = "https://docs.rs/tonlib-tlb-derive"
+keywords = ["ton", "tlb", "derive", "proc-macro"]
+categories = ["development-tools::procedural-macro-helpers"]
+
+[lib]
+proc-macro = true
+
+[dependencies]
+proc-macro-crate = "3.2"
+proc-macro2 = "1.0"
+quote = "1.0"
+syn = { version = "2.0", features = ["full"] }
+
+[dev-dependencies]
+num-bigint = "0.4.6"
+tl_core = { package = "tonlib-core", version = "0.25.7" }
