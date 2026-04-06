@@ -7,7 +7,7 @@ license = "MIT"
 readme = "README.md"
 repository = "https://github.com/vlste/tonlib-tlb-derive"
 documentation = "https://docs.rs/tonlib-tlb-derive"
-keywords = ["ton", "tlb", "derive", "proc-macro"]
+keywords = ["ton", "tlb", "derive", "proc-macro", "tonlib"]
 categories = ["development-tools::procedural-macro-helpers"]
 
 [lib]
